@@ -1,0 +1,29 @@
+schema: spec-driven
+
+context: |
+  Project: Full Stack FastAPI Template
+  Backend: FastAPI + SQLModel + Alembic + PostgreSQL
+  Frontend: React + Vite + TanStack Router + TanStack Query + Tailwind
+  Auth model: JWT bearer token; superuser and normal user roles
+  Development defaults:
+    - Backend local URL: http://127.0.0.1:8000
+    - Frontend local URL: http://127.0.0.1:5173
+  Repository conventions:
+    - Spec changes should describe user-visible behavior only
+    - Implementation details belong in design/tasks artifacts
+
+rules:
+  proposal:
+    - Explain business/user value first, then behavior changes.
+    - Use capability names in kebab-case (for specs/<capability>/spec.md).
+    - Keep proposal focused; defer non-goals explicitly.
+  specs:
+    - Main specs must contain "## Purpose" and "## Requirements".
+    - Every requirement must include at least one "#### Scenario:" block.
+    - Use normative language (SHALL/SHOULD) for expected behavior.
+  design:
+    - Document decisions, trade-offs, and failure handling.
+    - Do not duplicate requirements text from specs.
+  tasks:
+    - Group by deliverable and keep tasks testable.
+    - Include validation tasks (unit/integration/manual) for each group.
